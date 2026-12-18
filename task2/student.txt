@@ -1,0 +1,4 @@
+Name: Sai Skandan
+Course: B.Tech AIML
+Internship: Python Developer
+Task: Core Concepts and Skills
